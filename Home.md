@@ -1,1 +1,4 @@
-Welcome to the simple-tags wiki!
+
+Admin features
+
+Theme functions - Integration
