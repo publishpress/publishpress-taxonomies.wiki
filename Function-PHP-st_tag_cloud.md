@@ -26,7 +26,8 @@ Introduction
 	'notagstext' => __('No tags.', 'simpletags'),
 	'xformat' => __('<a href="%tag_link%" class="tag-link-%tag_id%" title="%tag_count% topics" %tag_rel% style="%tag_size% %tag_color%">%tag_name%</a>', 'simpletags'),
 	'title' => __('<h4>Tag Cloud</h4>', 'simpletags'),
-	'category' => 0
+	'category' => 0,
+ 	'taxonomy' => 'post_tag
 
 ### Example
 
@@ -99,4 +100,6 @@ We wish to display randomly the top 100 tags, the max width will be 45px, the mi
 * title
 	* (string) Specify the positioned title shown before tags cloud
 * category
-	* (string) Restrict tag cloud to a specifik category. (or more, separated with comma)
+	* (string) Restrict tag cloud to a specific category. (or more, separated with comma)
+* taxonomy
+	* (string) Select taxonomy to used for tag cloud
